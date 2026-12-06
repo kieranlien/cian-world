@@ -12,7 +12,7 @@ const identity = {
   name: 'Cian Lien',
   title: 'Cian Lien’s Bedroom',
   avatar: '🧑‍💻',
-  githubUrl: 'https://github.com/cian-lien',
+  githubUrl: 'https://github.com/kieranlien',
   skills: [
     'Go', 'gRPC', 'Kafka', 'Redis', 'PostgreSQL',
     'Eino', 'LangGraph', 'RAG', 'MCP',
@@ -52,7 +52,7 @@ const projects: ProjectConfig[] = [
       en: 'An interactive 3D blog. Open the computer to browse my work, read the diary, and watch the room change with the time of day.',
     },
     tech: ['R3F', 'Three.js', 'Blender', 'Markdown'],
-    url: 'https://github.com/cian-lien/cian-world',
+    url: 'https://github.com/kieranlien/cian-world',
     cover: bedroomCover,
   },
   {
@@ -63,7 +63,7 @@ const projects: ProjectConfig[] = [
       en: 'An open-source job search workbench with live A4 resume layout, local ATS checks, JD matching, and change-by-change AI review. Practice interviews, export PDFs, or share snapshots with contact details redacted.',
     },
     tech: ['React', 'TypeScript', 'TanStack Start', 'Hono', 'tRPC', 'AI SDK', 'PostgreSQL'],
-    url: 'https://github.com/cian-lien/rung',
+    url: 'https://github.com/kieranlien/rung',
     cover: rungCover,
   },
   {
@@ -74,7 +74,7 @@ const projects: ProjectConfig[] = [
       en: 'A Flutter chart component with candlestick, intraday, and depth views, plus zoom, crosshairs, and technical indicators.',
     },
     tech: ['Flutter', 'Dart'],
-    url: 'https://github.com/cian-lien/CandleAxis',
+    url: 'https://github.com/kieranlien/CandleAxis',
     cover: candleAxisCover,
   },
   {
@@ -85,7 +85,7 @@ const projects: ProjectConfig[] = [
       en: 'A frontend scaffolding CLI written in Rust. Pick a framework and template at the prompt to create a starter project.',
     },
     tech: ['Rust', 'Clap'],
-    url: 'https://github.com/cian-lien/matrix',
+    url: 'https://github.com/kieranlien/matrix',
     cover: matrixCover,
   },
   {
@@ -96,7 +96,7 @@ const projects: ProjectConfig[] = [
       en: 'Preview Live2D models in your browser and try cursor tracking, expression switching, and motion playback.',
     },
     tech: ['Next.js', 'PixiJS', 'Live2D'],
-    url: 'https://github.com/cian-lien/web-live2d-previewer',
+    url: 'https://github.com/kieranlien/web-live2d-previewer',
     cover: live2dCover,
   },
 ]
