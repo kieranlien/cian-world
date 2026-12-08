@@ -1,11 +1,11 @@
 ---
-title: 欢迎来到 Cian Lien’s World
+title: 欢迎来到 Kieran Lien’s Bedroom
 date: 2026-11-01
 tags: [随笔, 建站]
 summary: 从一间 3D 小房间开始，探索我的作品、介绍与文章。
 ---
 
-你好！欢迎来到 **Cian Lien’s World**。这里收藏我的作品、介绍与文章，可以从一间 **3D 小房间** 开始探索。
+你好！欢迎来到 **Kieran Lien’s Bedroom**。这里收藏我的作品、介绍与文章，可以从一间 **3D 小房间** 开始探索。
 
 ## 怎么逛
 
