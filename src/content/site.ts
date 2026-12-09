@@ -154,7 +154,7 @@ interface LinkConfig {
   url: string
 }
 
-// Most sites prevent embedding, so bookmarks continue to open in a new tab.
+// Web bookmarks open inside RoomOS; email links use the visitor's mail app.
 const links: LinkConfig[] = [
   { id: 'github', name: 'GitHub', icon: '🐙', url: identity.githubUrl },
   { id: 'juejin', name: { 'zh-CN': '掘金', en: 'Juejin' }, icon: '💎', url: 'https://juejin.cn/' },
