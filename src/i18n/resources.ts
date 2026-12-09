@@ -47,6 +47,7 @@ export const zhCN = {
     intro: '输入网址，或从书签开始。网页会在这台电脑里打开。',
     loading: '正在打开网页…',
     pageTitle: '网页：{{url}}',
+    embedHint: '页面未显示？部分网站不允许在此窗口内打开。',
   },
   terminal: {
     greeting: 'RoomOS 终端 v0.1 —— 输入 help 查看命令',
@@ -107,6 +108,7 @@ export const en = {
     intro: 'Enter a website or choose a bookmark to browse inside this computer.',
     loading: 'Opening page…',
     pageTitle: 'Web page: {{url}}',
+    embedHint: 'Page not showing? Some websites do not allow browsing inside this window.',
   },
   terminal: {
     greeting: 'RoomOS Terminal v0.1 — Type help for commands',
