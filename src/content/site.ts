@@ -26,6 +26,7 @@ const identity = {
     'Tool Calling',
     'Structured Output',
     'Langfuse',
+    'Claude Code',
   ],
 }
 
