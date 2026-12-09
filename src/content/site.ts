@@ -55,6 +55,7 @@ interface ProjectConfig {
 const projects: ProjectConfig[] = [
   {
     id: 'subcast',
+    isContributor: true,
     name: 'subcast',
     desc: {
       'zh-CN': '双语播客与 YouTube 学习工具，提供字幕对照、AI 导读和问答。',
