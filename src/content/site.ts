@@ -29,6 +29,7 @@ const identity = {
     'Claude Code',
     'Codex',
     'Cursor',
+    'Gin',
   ],
 }
 
