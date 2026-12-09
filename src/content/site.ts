@@ -54,16 +54,16 @@ interface ProjectConfig {
 
 const projects: ProjectConfig[] = [
   {
-    id: 'subcast',
+    id: 'codewhale',
     isContributor: true,
-    name: 'subcast',
+    name: 'CodeWhale',
     desc: {
-      'zh-CN': '双语播客与 YouTube 学习工具，提供字幕对照、AI 导读和问答。',
-      en: 'A podcast and YouTube learning app with bilingual subtitles, AI guides and Q&A.',
+      'zh-CN': 'Rust 编写的 AI 编程助手，支持多模型、终端交互与 MCP 工具。',
+      en: 'An AI coding agent built in Rust, with multiple model providers, a terminal interface and MCP tools.',
     },
-    tech: ['Tauri', 'Rust', 'React', 'TypeScript', 'SQLite'],
-    url: 'https://github.com/joeseesun/subcast',
-    cover: subcastCover,
+    tech: ['Rust', 'Ratatui'],
+    url: 'https://github.com/codewhale-hq/Codewhale',
+    cover: codewhaleCover,
   },
   {
     id: 'air',
@@ -78,38 +78,16 @@ const projects: ProjectConfig[] = [
     cover: airCover,
   },
   {
-    id: 'codewhale',
+    id: 'subcast',
     isContributor: true,
-    name: 'CodeWhale',
+    name: 'subcast',
     desc: {
-      'zh-CN': 'Rust 编写的 AI 编程助手，支持多模型、终端交互与 MCP 工具。',
-      en: 'An AI coding agent built in Rust, with multiple model providers, a terminal interface and MCP tools.',
+      'zh-CN': '双语播客与 YouTube 学习工具，提供字幕对照、AI 导读和问答。',
+      en: 'A podcast and YouTube learning app with bilingual subtitles, AI guides and Q&A.',
     },
-    tech: ['Rust', 'Ratatui'],
-    url: 'https://github.com/codewhale-hq/Codewhale',
-    cover: codewhaleCover,
-  },
-  {
-    id: 'world',
-    name: identity.title,
-    desc: {
-      'zh-CN': '可探索的 3D 个人博客，通过房间里的电脑与日记浏览作品和文章。',
-      en: 'An explorable 3D personal blog where a room’s computer and diary lead to projects and articles.',
-    },
-    tech: ['React Three Fiber', 'Three.js', 'Blender', 'TypeScript', 'Markdown'],
-    url: 'https://github.com/kieranlien/cian-world',
-    cover: bedroomCover,
-  },
-  {
-    id: 'rung',
-    name: 'Rung',
-    desc: {
-      'zh-CN': '求职准备工作台，集成简历排版、岗位匹配、AI 修改审阅与模拟面试。',
-      en: 'A job search workbench for resume layout, JD matching, AI edit review and interview practice.',
-    },
-    tech: ['React', 'TypeScript', 'TanStack Start', 'Hono', 'tRPC', 'AI SDK', 'PostgreSQL'],
-    url: 'https://github.com/kieranlien/rung',
-    cover: rungCover,
+    tech: ['Tauri', 'Rust', 'React', 'TypeScript', 'SQLite'],
+    url: 'https://github.com/joeseesun/subcast',
+    cover: subcastCover,
   },
   {
     id: 'candlex',
@@ -123,6 +101,17 @@ const projects: ProjectConfig[] = [
     cover: candleAxisCover,
   },
   {
+    id: 'rung',
+    name: 'Rung',
+    desc: {
+      'zh-CN': '求职准备工作台，集成简历排版、岗位匹配、AI 修改审阅与模拟面试。',
+      en: 'A job search workbench for resume layout, JD matching, AI edit review and interview practice.',
+    },
+    tech: ['React', 'TypeScript', 'TanStack Start', 'Hono', 'tRPC', 'AI SDK', 'PostgreSQL'],
+    url: 'https://github.com/kieranlien/rung',
+    cover: rungCover,
+  },
+  {
     id: 'matrix',
     name: 'matrix',
     desc: {
@@ -132,6 +121,17 @@ const projects: ProjectConfig[] = [
     tech: ['Rust', 'Clap', 'Vite'],
     url: 'https://github.com/kieranlien/matrix',
     cover: matrixCover,
+  },
+  {
+    id: 'world',
+    name: identity.title,
+    desc: {
+      'zh-CN': '可探索的 3D 个人博客，通过房间里的电脑与日记浏览作品和文章。',
+      en: 'An explorable 3D personal blog where a room’s computer and diary lead to projects and articles.',
+    },
+    tech: ['React Three Fiber', 'Three.js', 'Blender', 'TypeScript', 'Markdown'],
+    url: 'https://github.com/kieranlien/cian-world',
+    cover: bedroomCover,
   },
   {
     id: 'web-live2d-previewer',
