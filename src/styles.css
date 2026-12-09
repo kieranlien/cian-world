@@ -724,6 +724,7 @@ a {
 .browser-home { height: 100%; overflow: auto; padding: 24px; text-align: center; }
 .browser-home-icon { font-size: 38px; }
 .browser-home h2 { margin: 8px 0; font-size: 22px; }
+.browser-home > p { margin: 0 0 22px; font-size: 13px; }
 .browser .addr {
   background: #f3ece2;
   border-radius: 999px;
