@@ -25,6 +25,7 @@ const identity = {
     'Agent Engineering',
     'Tool Calling',
     'Structured Output',
+    'Langfuse',
   ],
 }
 
