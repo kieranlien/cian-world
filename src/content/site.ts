@@ -49,6 +49,7 @@ interface ProjectConfig {
   tech: string[]
   url: string
   cover: string
+  isContributor?: boolean
 }
 
 const projects: ProjectConfig[] = [
