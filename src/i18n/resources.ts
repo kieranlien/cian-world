@@ -50,6 +50,7 @@ export const en = {
   environment: enEnvironment,
   rooftop:enRooftop,
   language: { label: 'Language' },
+  project: { contributor: 'Contributor' },
   navigation: { label: 'Site content', articles: 'Articles', projects: 'Projects', about: 'About' },
   sun: {
     debug: 'Sun preview', preview: 'Simulated time', live: 'Live', estimated: 'Estimated',
