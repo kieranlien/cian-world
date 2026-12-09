@@ -31,6 +31,7 @@ const identity = {
     'Cursor',
     'Gin',
     'RabbitMQ',
+    'MySQL',
   ],
 }
 
