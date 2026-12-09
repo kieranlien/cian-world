@@ -247,7 +247,7 @@ function TerminalApp() {
         out.push(...COMMANDS.map(command => `${(command === 'cat' ? 'cat <N>' : command).padEnd(12)}${t(`terminal.${command}`)}`))
         break
       case 'whoami':
-        out.push(`${site.name} —— ${site.role}`, site.bio)
+        out.push(`${site.name} (@${site.githubUsername}) —— ${site.role}`, site.bio)
         break
       case 'ls':
         if (!posts.length) out.push(t('terminal.empty'))
