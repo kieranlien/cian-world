@@ -712,6 +712,7 @@ a {
 .browser-navigation { display: flex; gap: 3px; }
 .browser-toolbar button { min-width: 30px; min-height: 32px; border: 1px solid transparent; border-radius: 7px; color: #3b2f2f; background: transparent; font: inherit; }
 .browser-toolbar button:hover:not(:disabled) { background: #f3e7d4; border-color: #ded3c2; }
+.browser-toolbar button:disabled { opacity: .3; cursor: default; }
 .browser .addr {
   background: #f3ece2;
   border-radius: 999px;
