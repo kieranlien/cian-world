@@ -6,6 +6,7 @@ import { getSite } from '../content/site'
 import { useTranslation } from 'react-i18next'
 import { useLocale } from '../i18n'
 import { AboutProfile, ProjectList } from './SiteContent'
+import { BrowserApp } from './BrowserApp'
 
 /**
  * 仿桌面系统「RoomOS」：显示在电脑屏幕里的一个普通 React 组件。
@@ -199,25 +200,6 @@ function Taskbar({ wins, onPick }: { wins: Win[]; onPick: (id: AppId) => void })
 }
 
 /* ---------------- 应用 ---------------- */
-
-function BrowserApp() {
-  const { t } = useTranslation()
-  const site = getSite(useLocale())
-  return (
-    <div className="browser">
-      <div className="addr">🔒 roomos://bookmarks</div>
-      <div className="bookmarks">
-        {site.links.map((l) => (
-          <a key={l.id} className="bookmark" href={l.url} target="_blank" rel="noreferrer">
-            <span className="bm-icon">{l.icon}</span>
-            <span>{l.name}</span>
-          </a>
-        ))}
-      </div>
-      <p className="muted small">{t('desktop.bookmarks')}</p>
-    </div>
-  )
-}
 
 const COMMANDS = ['help', 'whoami', 'ls', 'cat', 'projects', 'date', 'clear', 'exit'] as const
 
