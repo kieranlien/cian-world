@@ -34,6 +34,7 @@ const identity = {
     'MySQL',
     'Nacos',
     'Helm',
+    'Prometheus',
   ],
 }
 
