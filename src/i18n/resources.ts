@@ -35,7 +35,7 @@ export const zhCN = {
     bookmarks: '书签会在新标签页打开（大多数网站禁止被嵌入到别的页面里）。', terminalInput: '终端命令',
   },
   browser: {
-
+    back: '后退',
   },
   terminal: {
     greeting: 'RoomOS 终端 v0.1 —— 输入 help 查看命令',
@@ -84,7 +84,7 @@ export const en = {
     bookmarks: 'Bookmarks open in a new tab (most websites do not allow embedding).', terminalInput: 'Terminal command',
   },
   browser: {
-
+    back: 'Back',
   },
   terminal: {
     greeting: 'RoomOS Terminal v0.1 — Type help for commands',
