@@ -24,6 +24,7 @@ const identity = {
     'Docker', 'Kubernetes',
     'Agent Engineering',
     'Tool Calling',
+    'Structured Output',
   ],
 }
 
