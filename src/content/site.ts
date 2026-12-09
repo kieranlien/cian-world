@@ -6,6 +6,7 @@ import rungCover from './project-covers/rung.webp'
 import live2dCover from './project-covers/web-live2d-previewer.webp'
 import codewhaleCover from './project-covers/codewhale.webp'
 import airCover from './project-covers/air.webp'
+import subcastCover from './project-covers/subcast.webp'
 
 type Localized<T> = Record<Locale, T>
 
