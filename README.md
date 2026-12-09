@@ -75,7 +75,7 @@ pnpm dev
 编辑 [`src/content/site.ts`](src/content/site.ts)，更新以下内容。
 
 - `title` 用于网站名称和各视图的页面标题。
-- `name`、`avatar`、`role`、`bio`、`location` 和 `skills` 用于个人介绍。
+- `name`、`githubUsername`、`avatar`、`role`、`bio`、`location` 和 `skills` 用于个人介绍。
 - `projects` 用于作品列表，每个项目包含名称、双语描述、技术标签、GitHub 链接和封面。`cover` 引用 `src/content/project-covers/` 下的 3:2 图片。
 - `links` 用于桌面浏览器中的常用链接。
 
