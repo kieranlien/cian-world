@@ -51,6 +51,17 @@ interface ProjectConfig {
 
 const projects: ProjectConfig[] = [
   {
+    id: 'codewhale',
+    name: 'CodeWhale',
+    desc: {
+      'zh-CN': 'Rust 编写的 AI 编程助手，支持多模型、终端交互与 MCP 工具。',
+      en: 'An AI coding agent built in Rust, with multiple model providers, a terminal interface and MCP tools.',
+    },
+    tech: ['Rust', 'Ratatui'],
+    url: 'https://github.com/codewhale-hq/Codewhale',
+    cover: codewhaleCover,
+  },
+  {
     id: 'world',
     name: identity.title,
     desc: {
