@@ -714,6 +714,7 @@ a {
 .browser-toolbar button:hover:not(:disabled) { background: #f3e7d4; border-color: #ded3c2; }
 .browser-toolbar button:disabled { opacity: .3; cursor: default; }
 .browser-address { flex: 1; min-width: 0; min-height: 32px; padding: 5px 12px; border: 1px solid #d5c8b5; border-radius: 999px; background: #fff; color: #3b2f2f; font: inherit; font-size: 13px; user-select: text; }
+.browser-address[aria-invalid='true'] { border-color: #a33b2e; }
 .browser .addr {
   background: #f3ece2;
   border-radius: 999px;
