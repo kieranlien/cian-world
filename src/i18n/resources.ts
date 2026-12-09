@@ -48,6 +48,7 @@ export const zhCN = {
     loading: '正在打开网页…',
     pageTitle: '网页：{{url}}',
     embedHint: '页面未显示？部分网站不允许在此窗口内打开。',
+    openExternal: '新标签页打开',
   },
   terminal: {
     greeting: 'RoomOS 终端 v0.1 —— 输入 help 查看命令',
@@ -109,6 +110,7 @@ export const en = {
     loading: 'Opening page…',
     pageTitle: 'Web page: {{url}}',
     embedHint: 'Page not showing? Some websites do not allow browsing inside this window.',
+    openExternal: 'Open in new tab',
   },
   terminal: {
     greeting: 'RoomOS Terminal v0.1 — Type help for commands',
