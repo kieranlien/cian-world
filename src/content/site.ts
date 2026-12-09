@@ -30,6 +30,7 @@ const identity = {
     'Codex',
     'Cursor',
     'Gin',
+    'RabbitMQ',
   ],
 }
 
