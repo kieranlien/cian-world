@@ -37,6 +37,7 @@ export const zhCN = {
   browser: {
     back: '后退',
     forward: '前进',
+    reload: '刷新',
   },
   terminal: {
     greeting: 'RoomOS 终端 v0.1 —— 输入 help 查看命令',
@@ -87,6 +88,7 @@ export const en = {
   browser: {
     back: 'Back',
     forward: 'Forward',
+    reload: 'Reload',
   },
   terminal: {
     greeting: 'RoomOS Terminal v0.1 — Type help for commands',
