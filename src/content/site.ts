@@ -18,8 +18,8 @@ const identity = {
   title: 'Kieran Lien’s Bedroom',
   avatar: '🧑‍💻',
   githubUsername,
-  email: 'cianlien06@gmail.com',
   githubUrl: `https://github.com/${githubUsername}`,
+  email: 'cianlien06@gmail.com',
   skills: [
     'Agent Engineering', 'Eino', 'Tool Calling', 'Structured Output', 'Langfuse', 'RAG', 'MCP',
     'Claude Code', 'Codex', 'Cursor',
