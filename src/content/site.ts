@@ -32,6 +32,7 @@ const identity = {
     'Gin',
     'RabbitMQ',
     'MySQL',
+    'Nacos',
   ],
 }
 
