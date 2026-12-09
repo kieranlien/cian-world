@@ -23,6 +23,7 @@ const identity = {
     'React', 'Next.js', 'TypeScript', 'Flutter',
     'Docker', 'Kubernetes',
     'Agent Engineering',
+    'Tool Calling',
   ],
 }
 
