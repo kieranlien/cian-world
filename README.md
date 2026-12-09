@@ -76,7 +76,7 @@ pnpm dev
 
 - `title` 用于网站名称和各视图的页面标题。
 - `name`、`githubUsername`、`email`、`avatar`、`role`、`bio`、`location` 和 `skills` 用于个人介绍。
-- `projects` 用于作品列表，每个项目包含名称、双语描述、技术标签、GitHub 链接和封面。`cover` 引用 `src/content/project-covers/` 下的 3:2 图片。
+- `projects` 用于项目列表，每个项目包含名称、双语描述、技术标签、GitHub 链接和封面。`cover` 引用 `src/content/project-covers/` 下的 3:2 图片。
 - `links` 用于桌面浏览器中的常用链接。
 
 RoomOS 中的个人介绍、项目窗口和终端会读取这份配置。页面标题及左上角的网站名称由 `site.title` 提供，个人姓名由 `site.name` 提供。
