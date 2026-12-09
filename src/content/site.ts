@@ -92,7 +92,7 @@ const projects: ProjectConfig[] = [
       'zh-CN': '可探索的 3D 个人博客，通过房间里的电脑与日记浏览作品和文章。',
       en: 'An explorable 3D personal blog where a room’s computer and diary lead to projects and articles.',
     },
-    tech: ['React Three Fiber', 'Three.js', 'Blender', 'Markdown'],
+    tech: ['React Three Fiber', 'Three.js', 'Blender', 'TypeScript', 'Markdown'],
     url: 'https://github.com/kieranlien/cian-world',
     cover: bedroomCover,
   },
