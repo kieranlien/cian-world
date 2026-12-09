@@ -723,6 +723,7 @@ a {
 .browser-loading { position: absolute; top: 8px; left: 50%; transform: translateX(-50%); z-index: 1; padding: 5px 12px; border: 1px solid #ded3c2; border-radius: 999px; background: #fff8ed; font-size: 12px; pointer-events: none; }
 .browser-home { height: 100%; overflow: auto; padding: 24px; text-align: center; }
 .browser-home-icon { font-size: 38px; }
+.browser-home h2 { margin: 8px 0; font-size: 22px; }
 .browser .addr {
   background: #f3ece2;
   border-radius: 999px;
