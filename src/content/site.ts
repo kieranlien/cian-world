@@ -122,7 +122,7 @@ const projects: ProjectConfig[] = [
     id: 'matrix',
     name: 'matrix',
     desc: {
-      'zh-CN': 'Rust 编写的 Vite 脚手架，通过命令行交互选择框架和模板，生成项目目录。',
+      'zh-CN': 'Rust 编写的 Vite 脚手架，通过交互式命令行创建 React、Vue 或 Vanilla 项目。',
       en: 'A frontend scaffolding CLI written in Rust. Pick a framework and template at the prompt to create a starter project.',
     },
     tech: ['Rust', 'Clap'],
