@@ -136,7 +136,7 @@ const projects: ProjectConfig[] = [
       'zh-CN': '浏览器里的 Live2D 模型预览工具，支持视线跟随、表情切换和动作播放。',
       en: 'A browser-based Live2D model viewer with gaze tracking, expression switching and motion playback.',
     },
-    tech: ['Next.js', 'React', 'TypeScript', 'PixiJS', 'Live2D'],
+    tech: ['Next.js', 'React', 'TypeScript', 'PixiJS', 'Live2D Cubism'],
     url: 'https://github.com/kieranlien/web-live2d-previewer',
     cover: live2dCover,
   },
