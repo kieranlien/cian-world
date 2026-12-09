@@ -52,6 +52,7 @@ interface ProjectConfig {
   isContributor?: boolean
 }
 
+// Curated in the same order as the GitHub profile; descriptions focus on each project’s purpose.
 const projects: ProjectConfig[] = [
   {
     id: 'codewhale',
