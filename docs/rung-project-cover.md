@@ -4,7 +4,7 @@
 
 ## 内容来源
 
-- [GitHub 主页](https://github.com/kieranlien/kieranlien/blob/main/README.md)：确认项目名称为 Rung，定位为开源求职冲刺全流程工作台。
+- [GitHub 主页](https://github.com/kieranlien/kieranlien/blob/main/README.md)：确认项目名称为 Rung，定位为求职冲刺全流程工作台。
 - [Rung README](https://github.com/kieranlien/rung/blob/main/README.md)：确认 A4 排版、本地 ATS 诊断、JD 匹配、AI Diff 审阅、模拟面试、PDF 导出及脱敏分享能力。AI 功能需配置 BYOK，在线分享需配置云端。
 - [Web 依赖](https://github.com/kieranlien/rung/blob/main/apps/web/package.json)与 [API 依赖](https://github.com/kieranlien/rung/blob/main/apps/api/package.json)：核对卡片展示的 React、TypeScript、TanStack Start、Hono、tRPC、AI SDK 和 PostgreSQL。
 
