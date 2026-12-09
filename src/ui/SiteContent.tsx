@@ -33,6 +33,7 @@ export function ProjectList() {
           <img className="project-cover" src={project.cover} alt={project.name} width={1200} height={800}
             decoding="async" loading={index === 0 ? 'eager' : 'lazy'} />
           <div className="project-details">
+            {project.isContributor && <div className="chips"><span className="chip">{t('project.contributor')}</span></div>}
             <p>{project.desc}</p>
             <div className="chips">
               {project.tech.map(tech => <span key={tech} className="chip">{tech}</span>)}
