@@ -90,7 +90,7 @@ const projects: ProjectConfig[] = [
     name: identity.title,
     desc: {
       'zh-CN': '可探索的 3D 个人博客，通过房间里的电脑与日记浏览作品和文章。',
-      en: 'An Open the computer to browse my work, read the diary, and watch the room change with the time of day.',
+      en: 'An explorable 3D personal blog where a room’s computer and diary lead to projects and articles.',
     },
     tech: ['R3F', 'Three.js', 'Blender', 'Markdown'],
     url: 'https://github.com/kieranlien/cian-world',
