@@ -22,6 +22,7 @@ export function AboutProfile() {
 }
 
 export function ProjectList() {
+  const { t } = useTranslation()
   const { projects } = getSite(useLocale())
 
   return (
