@@ -101,7 +101,7 @@ const projects: ProjectConfig[] = [
     name: 'Rung',
     desc: {
       'zh-CN': '求职准备工作台，集成简历排版、岗位匹配、AI 修改审阅与模拟面试。',
-      en: 'An open-source job search workbench with live A4 resume layout, local ATS checks, JD matching, and change-by-change AI review. Practice interviews, export PDFs, or share snapshots with contact details redacted.',
+      en: 'A job search workbench for local ATS checks, JD matching, and change-by-change AI review. Practice interviews, export PDFs, or share snapshots with contact details redacted.',
     },
     tech: ['React', 'TypeScript', 'TanStack Start', 'Hono', 'tRPC', 'AI SDK', 'PostgreSQL'],
     url: 'https://github.com/kieranlien/rung',
