@@ -77,6 +77,7 @@ const projects: ProjectConfig[] = [
   },
   {
     id: 'codewhale',
+    isContributor: true,
     name: 'CodeWhale',
     desc: {
       'zh-CN': 'Rust 编写的 AI 编程助手，支持多模型、终端交互与 MCP 工具。',
