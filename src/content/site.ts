@@ -33,6 +33,7 @@ const identity = {
     'RabbitMQ',
     'MySQL',
     'Nacos',
+    'Helm',
   ],
 }
 
