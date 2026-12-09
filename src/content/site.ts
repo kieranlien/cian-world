@@ -53,6 +53,17 @@ interface ProjectConfig {
 
 const projects: ProjectConfig[] = [
   {
+    id: 'subcast',
+    name: 'subcast',
+    desc: {
+      'zh-CN': '双语播客与 YouTube 学习工具，提供字幕对照、AI 导读和问答。',
+      en: 'A podcast and YouTube learning app with bilingual subtitles, AI guides and Q&A.',
+    },
+    tech: ['Tauri', 'Rust', 'React', 'TypeScript', 'SQLite'],
+    url: 'https://github.com/joeseesun/subcast',
+    cover: subcastCover,
+  },
+  {
     id: 'air',
     name: 'Air',
     desc: {
