@@ -34,6 +34,9 @@ export const zhCN = {
     close: '关闭', leave: '离开电脑',
     bookmarks: '书签会在新标签页打开（大多数网站禁止被嵌入到别的页面里）。', terminalInput: '终端命令',
   },
+  browser: {
+
+  },
   terminal: {
     greeting: 'RoomOS 终端 v0.1 —— 输入 help 查看命令',
     help: '显示这份帮助', whoami: '我是谁', ls: '列出所有日记', cat: '打开第 N 篇日记',
@@ -79,6 +82,9 @@ export const en = {
     about: 'About me.txt', projects: 'My projects', browser: 'Browser', terminal: 'Terminal', blog: 'Diary',
     close: 'Close', leave: 'Leave computer',
     bookmarks: 'Bookmarks open in a new tab (most websites do not allow embedding).', terminalInput: 'Terminal command',
+  },
+  browser: {
+
   },
   terminal: {
     greeting: 'RoomOS Terminal v0.1 — Type help for commands',
