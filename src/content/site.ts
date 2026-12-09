@@ -123,7 +123,7 @@ const projects: ProjectConfig[] = [
     name: 'matrix',
     desc: {
       'zh-CN': 'Rust 编写的 Vite 脚手架，通过交互式命令行创建 React、Vue 或 Vanilla 项目。',
-      en: 'A frontend scaffolding CLI written in Rust. Pick a framework and template at the prompt to create a starter project.',
+      en: 'A Vite scaffolding CLI built in Rust for Pick a framework and template at the prompt to create a starter project.',
     },
     tech: ['Rust', 'Clap'],
     url: 'https://github.com/kieranlien/matrix',
