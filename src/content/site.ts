@@ -125,7 +125,7 @@ const projects: ProjectConfig[] = [
       'zh-CN': 'Rust 编写的 Vite 脚手架，通过交互式命令行创建 React、Vue 或 Vanilla 项目。',
       en: 'A Vite scaffolding CLI built in Rust for creating React, Vue or Vanilla projects.',
     },
-    tech: ['Rust', 'Clap'],
+    tech: ['Rust', 'Clap', 'Vite'],
     url: 'https://github.com/kieranlien/matrix',
     cover: matrixCover,
   },
