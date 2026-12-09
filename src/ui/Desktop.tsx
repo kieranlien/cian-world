@@ -153,7 +153,7 @@ function Window({ win, title, size, rootRef, onFocus, onClose, onMove, children 
 
   return (
     <div
-      className="window"
+      className={`window window-${win.id}`}
       style={{ left: win.x, top: win.y, width: size.w, height: size.h, zIndex: win.z }}
       onPointerDown={onFocus}
     >
