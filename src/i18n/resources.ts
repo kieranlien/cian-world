@@ -32,7 +32,7 @@ export const zhCN = {
   desktop: {
     about: '关于我.txt', projects: '我的项目', browser: '浏览器', terminal: '终端', blog: '日记本',
     close: '关闭', leave: '离开电脑',
-    bookmarks: '书签会在新标签页打开（大多数网站禁止被嵌入到别的页面里）。', terminalInput: '终端命令',
+    terminalInput: '终端命令',
   },
   browser: {
     back: '后退', forward: '前进', reload: '刷新', home: '书签首页',
@@ -86,7 +86,7 @@ export const en = {
   desktop: {
     about: 'About me.txt', projects: 'My projects', browser: 'Browser', terminal: 'Terminal', blog: 'Diary',
     close: 'Close', leave: 'Leave computer',
-    bookmarks: 'Bookmarks open in a new tab (most websites do not allow embedding).', terminalInput: 'Terminal command',
+    terminalInput: 'Terminal command',
   },
   browser: {
     back: 'Back', forward: 'Forward', reload: 'Reload', home: 'Bookmarks',
