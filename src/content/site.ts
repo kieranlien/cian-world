@@ -133,7 +133,7 @@ const projects: ProjectConfig[] = [
     id: 'web-live2d-previewer',
     name: 'Live2D Web Previewer',
     desc: {
-      'zh-CN': '在浏览器里预览 Live2D 模型，可以测试视线跟随、切换表情和播放动作。',
+      'zh-CN': '浏览器里的 Live2D 模型预览工具，可以测试视线跟随、切换表情和播放动作。',
       en: 'Preview Live2D models in your browser and try cursor tracking, expression switching, and motion playback.',
     },
     tech: ['Next.js', 'PixiJS', 'Live2D'],
