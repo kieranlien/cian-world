@@ -52,6 +52,17 @@ interface ProjectConfig {
 
 const projects: ProjectConfig[] = [
   {
+    id: 'air',
+    name: 'Air',
+    desc: {
+      'zh-CN': 'Go 应用热重载工具，在文件变化时自动重新构建并重启程序。',
+      en: 'A live-reloading tool that rebuilds and restarts Go apps when files change.',
+    },
+    tech: ['Go'],
+    url: 'https://github.com/air-verse/air',
+    cover: airCover,
+  },
+  {
     id: 'codewhale',
     name: 'CodeWhale',
     desc: {
