@@ -31,7 +31,7 @@ const APPS: AppDef[] = [
 const SIZES: Record<AppId, { w: number; h: number }> = {
   about: { w: 460, h: 340 },
   projects: { w: 560, h: 380 },
-  browser: { w: 740, h: 380 },
+  browser: { w: 740, h: 460 },
   terminal: { w: 520, h: 320 },
 }
 
