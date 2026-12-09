@@ -34,7 +34,7 @@ const profile: Localized<{ role: string; bio: string; location: string }> = {
   },
   en: {
     role: 'AI full-stack engineer',
-    bio: 'I started in frontend development and now ship AI features across Go services, agent workflows, and React interfaces. Here I share my projects, writing, and everyday life.',
+    bio: 'I started programming in 2021 and now ship AI features across Go services, agent workflows, and React interfaces. Here I share my projects, writing, and everyday life.',
     location: 'Guangzhou',
   },
 }
