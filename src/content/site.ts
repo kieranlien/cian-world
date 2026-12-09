@@ -28,6 +28,7 @@ const identity = {
     'Langfuse',
     'Claude Code',
     'Codex',
+    'Cursor',
   ],
 }
 
