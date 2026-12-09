@@ -38,6 +38,7 @@ const identity = {
     'Grafana',
     'Sentry',
     'TanStack',
+    'Tailwind CSS',
   ],
 }
 
