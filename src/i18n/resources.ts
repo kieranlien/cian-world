@@ -44,6 +44,7 @@ export const zhCN = {
     go: '前往',
     invalidAddress: '请输入有效的 http:// 或 https:// 网页地址，例如 threejs.org。',
     welcome: '去网上逛逛',
+    intro: '输入网址，或从书签开始。网页会在这台电脑里打开。',
   },
   terminal: {
     greeting: 'RoomOS 终端 v0.1 —— 输入 help 查看命令',
@@ -101,6 +102,7 @@ export const en = {
     go: 'Go',
     invalidAddress: 'Enter a valid http:// or https:// web address, such as threejs.org.',
     welcome: 'A little window to the web',
+    intro: 'Enter a website or choose a bookmark to browse inside this computer.',
   },
   terminal: {
     greeting: 'RoomOS Terminal v0.1 — Type help for commands',
