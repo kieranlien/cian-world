@@ -19,7 +19,7 @@ const identity = {
   githubUrl: `https://github.com/${githubUsername}`,
   skills: [
     'Go', 'gRPC', 'Kafka', 'Redis', 'PostgreSQL',
-    'Eino', 'LangGraph', 'RAG', 'MCP',
+    'Eino', 'RAG', 'MCP',
     'React', 'Next.js', 'TypeScript', 'Flutter',
     'Docker', 'Kubernetes',
   ],
