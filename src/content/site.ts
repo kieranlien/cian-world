@@ -22,6 +22,7 @@ const identity = {
     'Eino', 'RAG', 'MCP',
     'React', 'Next.js', 'TypeScript', 'Flutter',
     'Docker', 'Kubernetes',
+    'Agent Engineering',
   ],
 }
 
