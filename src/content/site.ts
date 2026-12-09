@@ -7,6 +7,8 @@ import live2dCover from './project-covers/web-live2d-previewer.webp'
 
 type Localized<T> = Record<Locale, T>
 
+const githubUsername = 'kieranlien'
+
 // 共用身份与技术名称不翻译。描述性内容与对应记录一起维护，项目/书签以 id 标识。
 const identity = {
   name: 'Kieran Lien',
