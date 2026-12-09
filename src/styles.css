@@ -727,6 +727,7 @@ a {
 .browser-home > p { margin: 0 0 22px; font-size: 13px; }
 .browser-footer { display: flex; flex: none; align-items: center; justify-content: space-between; gap: 12px; padding: 7px 10px; border-top: 1px solid #ded3c2; background: #fff8ed; font-size: 11px; }
 .browser-footer span { color: #776b5d; }
+.browser-footer a { flex: none; color: #574532; }
 .browser .addr {
   background: #f3ece2;
   border-radius: 999px;
