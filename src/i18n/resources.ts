@@ -46,6 +46,7 @@ export const zhCN = {
     welcome: '去网上逛逛',
     intro: '输入网址，或从书签开始。网页会在这台电脑里打开。',
     loading: '正在打开网页…',
+    pageTitle: '网页：{{url}}',
   },
   terminal: {
     greeting: 'RoomOS 终端 v0.1 —— 输入 help 查看命令',
@@ -105,6 +106,7 @@ export const en = {
     welcome: 'A little window to the web',
     intro: 'Enter a website or choose a bookmark to browse inside this computer.',
     loading: 'Opening page…',
+    pageTitle: 'Web page: {{url}}',
   },
   terminal: {
     greeting: 'RoomOS Terminal v0.1 — Type help for commands',
