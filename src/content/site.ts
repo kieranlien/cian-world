@@ -4,6 +4,7 @@ import bedroomCover from './project-covers/kieran-bedroom.webp'
 import matrixCover from './project-covers/matrix.webp'
 import rungCover from './project-covers/rung.webp'
 import live2dCover from './project-covers/web-live2d-previewer.webp'
+import codewhaleCover from './project-covers/codewhale.webp'
 
 type Localized<T> = Record<Locale, T>
 
