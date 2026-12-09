@@ -158,7 +158,7 @@ const links: LinkConfig[] = [
   { id: 'github', name: 'GitHub', icon: '🐙', url: identity.githubUrl },
   { id: 'juejin', name: { 'zh-CN': '掘金', en: 'Juejin' }, icon: '💎', url: 'https://juejin.cn/' },
   { id: 'threejs', name: 'Three.js', icon: '🧊', url: 'https://threejs.org/' },
-  { id: 'email', name: { 'zh-CN': '邮箱', en: 'Email' }, icon: '✉️', url: 'mailto:you@example.com' },
+  { id: 'email', name: { 'zh-CN': '邮箱', en: 'Email' }, icon: '✉️', url: `mailto:${identity.email}` },
 ]
 
 const localize = (value: string | Localized<string>, locale: Locale) => typeof value === 'string' ? value : value[locale]
