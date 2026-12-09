@@ -744,6 +744,7 @@ a {
   text-decoration: none;
   background: #fff;
   color: #3b2f2f;
+  font: inherit;
   transition: transform 0.12s;
 }
 .bookmark:hover {
