@@ -717,6 +717,7 @@ a {
 .browser-address[aria-invalid='true'] { border-color: #a33b2e; }
 .browser-toolbar .browser-go { padding: 0 10px; border-color: #d5c8b5; background: #ffe7c2; white-space: nowrap; }
 .browser :is(button, input, a):focus-visible { outline: 2px solid #3b2f2f; outline-offset: 2px; }
+.browser-error { flex: none; margin: 0; padding: 7px 12px; color: #8d3027; background: #fff0e8; font-size: 12px; }
 .browser .addr {
   background: #f3ece2;
   border-radius: 999px;
