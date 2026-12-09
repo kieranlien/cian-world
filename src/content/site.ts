@@ -29,7 +29,7 @@ const identity = {
 const profile: Localized<{ role: string; bio: string; location: string }> = {
   'zh-CN': {
     role: 'AI 全栈工程师',
-    bio: '2021 年接触编程，现专注 AI 应用、Go 后端与 React 前端，关注 Agent 工程化与分布式后端。这里记录我的作品、文章和日常。',
+    bio: '2021 年接触编程，现专注 AI 应用、Go 后端与 React 前端，关注 Agent 工程化与分布式后端。这里分享我的作品、技术文章与日常。',
     location: '广州',
   },
   en: {
