@@ -37,6 +37,7 @@ const identity = {
     'Prometheus',
     'Grafana',
     'Sentry',
+    'TanStack',
   ],
 }
 
