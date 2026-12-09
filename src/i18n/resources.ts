@@ -4,6 +4,7 @@ export const zhCN = {
   environment: zhEnvironment,
   rooftop:zhRooftop,
   language: { label: '语言' },
+  project: { contributor: '贡献者' },
   navigation: { label: '内容导航', articles: '文章', projects: '项目', about: '关于' },
   sun: {
     debug: '太阳调试', preview: '模拟时间', live: '实时', estimated: '估算',
