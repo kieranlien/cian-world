@@ -111,7 +111,7 @@ const projects: ProjectConfig[] = [
     id: 'candlex',
     name: 'CandleAxis',
     desc: {
-      'zh-CN': 'Flutter 金融图表组件，支持 K 线、分时和深度图，以及缩放、十字线和技术指标。',
+      'zh-CN': 'Flutter 金融图表组件，支持 K 线、深度图、技术指标与交互绘图。',
       en: 'A Flutter chart component with candlestick, intraday, and depth views, plus zoom, crosshairs, and technical indicators.',
     },
     tech: ['Flutter', 'Dart'],
