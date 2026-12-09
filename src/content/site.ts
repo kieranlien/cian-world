@@ -66,6 +66,7 @@ const projects: ProjectConfig[] = [
   },
   {
     id: 'air',
+    isContributor: true,
     name: 'Air',
     desc: {
       'zh-CN': 'Go 应用热重载工具，在文件变化时自动重新构建并重启程序。',
