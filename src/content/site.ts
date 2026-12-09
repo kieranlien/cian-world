@@ -15,6 +15,7 @@ const identity = {
   title: 'Kieran Lien’s Bedroom',
   avatar: '🧑‍💻',
   githubUsername,
+  email: 'cianlien06@gmail.com',
   githubUrl: `https://github.com/${githubUsername}`,
   skills: [
     'Go', 'gRPC', 'Kafka', 'Redis', 'PostgreSQL',
