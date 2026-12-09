@@ -11,7 +11,7 @@ export function AboutProfile() {
       <div className="avatar" aria-hidden="true">{site.avatar}</div>
       <h2>{site.name}</h2>
       <p className="muted">
-        {site.role} · {site.location} · <a href={site.githubUrl} target="_blank" rel="noreferrer">GitHub</a>
+        {site.role} · {site.location} · <a href={site.githubUrl} target="_blank" rel="noreferrer">@{site.githubUsername}</a>
       </p>
       <p>{site.bio}</p>
       <div className="chips">
