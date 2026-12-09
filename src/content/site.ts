@@ -100,7 +100,7 @@ const projects: ProjectConfig[] = [
     id: 'rung',
     name: 'Rung',
     desc: {
-      'zh-CN': '开源求职冲刺工作台：实时 A4 简历排版与本地 ATS 诊断，对照岗位 JD 优化并逐条审阅 AI 修改，准备模拟面试，导出 PDF 或分享脱敏快照。',
+      'zh-CN': '求职准备工作台，实时 A4 简历排版与本地 ATS 诊断，对照岗位 JD 优化并逐条审阅 AI 修改，准备模拟面试，导出 PDF 或分享脱敏快照。',
       en: 'An open-source job search workbench with live A4 resume layout, local ATS checks, JD matching, and change-by-change AI review. Practice interviews, export PDFs, or share snapshots with contact details redacted.',
     },
     tech: ['React', 'TypeScript', 'TanStack Start', 'Hono', 'tRPC', 'AI SDK', 'PostgreSQL'],
