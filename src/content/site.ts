@@ -35,6 +35,7 @@ const identity = {
     'Nacos',
     'Helm',
     'Prometheus',
+    'Grafana',
   ],
 }
 
