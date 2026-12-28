@@ -2,7 +2,7 @@ import { defaultLocale, type Locale } from '../i18n/locale'
 import candleAxisCover from './project-covers/candleaxis.webp'
 import bedroomCover from './project-covers/kieran-bedroom.webp'
 import matrixCover from './project-covers/matrix.webp'
-import rungCover from './project-covers/rung.webp'
+import anefoldCover from './project-covers/anefold.webp'
 import live2dCover from './project-covers/web-live2d-previewer.webp'
 import codewhaleCover from './project-covers/codewhale.webp'
 import airCover from './project-covers/air.webp'
@@ -103,14 +103,14 @@ const projects: ProjectConfig[] = [
   },
   {
     id: 'rung',
-    name: 'Rung',
+    name: 'Anefold',
     desc: {
       'zh-CN': '求职准备工作台，集成简历排版、岗位匹配、AI 修改审阅与模拟面试。',
       en: 'A job search workbench for resume layout, JD matching, AI edit review and interview practice.',
     },
     tech: ['React', 'TypeScript', 'TanStack Start', 'Hono', 'tRPC', 'AI SDK', 'PostgreSQL'],
-    url: 'https://github.com/kieranlien/rung',
-    cover: rungCover,
+    url: 'https://github.com/kieranlien/anefold',
+    cover: anefoldCover,
   },
   {
     id: 'matrix',
